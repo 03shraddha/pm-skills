@@ -2,6 +2,8 @@
 
 **skills vs prompts:** prompts are one-time instructions you retype every session. skills are saved workflows: type `/skill-name` and claude runs a structured process with built-in frameworks and the right output format. write once, reuse forever.
 
+![Browsing a product management skill from example input to scored feature table](docs/demo.gif)
+
 **skills can also bundle** python scripts, reference files, and assets, loaded progressively. only what claude needs, when it needs it. no wasted tokens.
 
 6 claude code skills i think every product person will find helpful. use them to move faster, think clearer, and skip the repetitive stuff.
